@@ -2,7 +2,7 @@
 
 Reference set of yap-format reels. Read this before writing any script — pull pacing and hook structure from what's here, not from priors.
 
-Updated 2026-11-30 · 0 active · 14 archived (older than 90 days)
+Updated 2026-12-07 · 0 active · 14 archived (older than 90 days)
 
 ---
 
